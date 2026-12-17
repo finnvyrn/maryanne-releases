@@ -8,8 +8,8 @@
         "linux-snap-store": true,
         "linux-flathub": false,
         "linux-aur": true,
-        "macos-app-store": false,
-        "windows-microsoft-store": false
+        "macos-app-store": true,
+        "windows-microsoft-store": true
       },
       "urls-for-direct-downloading": {
         "linux-github": "https://github.com/finnvyrn/maryanne-releases/releases/download/v4.8.2/Maryanne-x86_64.AppImage"

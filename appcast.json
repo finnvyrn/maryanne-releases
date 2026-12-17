@@ -2,6 +2,56 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "4.8.1",
+      "platforms": {
+        "linux-github": true,
+        "linux-snap-store": true,
+        "linux-flathub": false,
+        "linux-aur": true,
+        "macos-app-store": false,
+        "windows-microsoft-store": false
+      },
+      "urls-for-direct-downloading": {
+        "linux-github": "https://github.com/finnvyrn/maryanne-releases/releases/download/v4.8.1/Maryanne-x86_64.AppImage"
+      },
+      "releaseNotes": {
+        "ar": "أصبح توفر الأصوات المحلية أوضح أثناء تحميلها. تُحفظ أسماء الكتب المستوردة وامتدادات ملفاتها كما هي. تظهر الآن علامة تحميل أثناء تحميل أغلفة الكتب في المتجر.",
+        "bg": "Наличността на локалните гласове вече се показва по-ясно, докато се зареждат. Имената на импортираните книги и разширенията на файловете се запазват. Кориците в книжарницата вече показват индикатор за зареждане.",
+        "cs-CZ": "Dostupnost místních hlasů je při načítání přehlednější. Názvy importovaných knih a přípony souborů zůstávají zachovány. Obálky v knihkupectví nyní během načítání zobrazují indikátor.",
+        "de-DE": "Die Verfügbarkeit lokaler Stimmen wird während des Ladens deutlicher angezeigt. Importierte Buchtitel und Dateiendungen bleiben erhalten. Buchcover im Store zeigen jetzt während des Ladens einen Ladeindikator.",
+        "el-GR": "Η διαθεσιμότητα των τοπικών φωνών εμφανίζεται πιο καθαρά κατά τη φόρτωση. Τα ονόματα και οι επεκτάσεις αρχείων των βιβλίων που εισάγετε διατηρούνται. Τα εξώφυλλα στο βιβλιοπωλείο εμφανίζουν πλέον ένδειξη φόρτωσης.",
+        "en-US": "Local voice availability is clearer while voices load. Imported book filenames and extensions are preserved. Book store covers now show a loading indicator while they load.",
+        "es-419": "Ahora es más claro cuándo se están cargando las voces locales. Se conservan los nombres y las extensiones de archivo de los libros importados. Las portadas de la tienda ahora muestran un indicador mientras se cargan.",
+        "es-ES": "Ahora se indica con más claridad cuándo se están cargando las voces locales. Se conservan los nombres y las extensiones de archivo de los libros importados. Las portadas de la tienda ahora muestran un indicador durante la carga.",
+        "fi-FI": "Paikallisten äänien saatavuus näkyy nyt selvemmin latauksen aikana. Tuotujen kirjojen nimet ja tiedostopäätteet säilyvät ennallaan. Kirjakaupan kansissa näkyy nyt latauksen aikana ilmaisin.",
+        "fr-CA": "La disponibilité des voix locales est plus claire pendant le chargement. Les noms et les extensions des fichiers des livres importés sont conservés. Les couvertures de la boutique affichent maintenant un indicateur pendant leur chargement.",
+        "fr-FR": "La disponibilité des voix locales est plus claire pendant le chargement. Les noms et extensions de fichiers des livres importés sont conservés. Les couvertures de la boutique affichent désormais un indicateur pendant leur chargement.",
+        "hi-IN": "लोड होते समय स्थानीय आवाज़ों की उपलब्धता अब अधिक स्पष्ट दिखती है। आयात की गई किताबों के नाम और फ़ाइल एक्सटेंशन सुरक्षित रहते हैं। स्टोर में किताबों के कवर लोड होते समय अब संकेतक दिखता है।",
+        "hr": "Dostupnost lokalnih glasova sada je jasnija tijekom učitavanja. Nazivi uvezenih knjiga i datotečni nastavci ostaju sačuvani. Naslovnice u knjižari sada prikazuju pokazatelj tijekom učitavanja.",
+        "hu-HU": "A helyi hangok elérhetősége betöltés közben mostantól egyértelműbb. Az importált könyvek neve és fájlkiterjesztése megmarad. Az áruházban a könyvborítók betöltés közben jelzést mutatnak.",
+        "id": "Ketersediaan suara lokal kini terlihat lebih jelas saat dimuat. Nama dan ekstensi file buku yang diimpor tetap dipertahankan. Sampul buku di toko kini menampilkan indikator saat dimuat.",
+        "it-IT": "La disponibilità delle voci locali è più chiara durante il caricamento. I nomi e le estensioni dei file dei libri importati vengono mantenuti. Le copertine nello store ora mostrano un indicatore durante il caricamento.",
+        "iw-IL": "הזמינות של קולות מקומיים מוצגת כעת בצורה ברורה יותר בזמן הטעינה. שמות הקבצים והסיומות של ספרים שיובאו נשמרים. עטיפות הספרים בחנות מציגות כעת מחוון בזמן הטעינה.",
+        "ja-JP": "ローカル音声の読み込み中に、利用状況がより分かりやすく表示されるようになりました。インポートした本のファイル名と拡張子が保持されます。ストアの本の表紙には読み込み中のインジケーターが表示されます。",
+        "ko-KR": "로컬 음성이 로드되는 동안 사용 가능 여부가 더 명확하게 표시됩니다. 가져온 책의 파일 이름과 확장자가 유지됩니다. 스토어의 책 표지에 로딩 중 표시가 나타납니다.",
+        "ms": "Ketersediaan suara setempat kini lebih jelas semasa dimuatkan. Nama fail dan sambungan fail buku yang diimport dikekalkan. Kulit buku di kedai kini memaparkan penunjuk semasa dimuatkan.",
+        "nl-NL": "De beschikbaarheid van lokale stemmen is duidelijker tijdens het laden. Bestandsnamen en extensies van geïmporteerde boeken blijven behouden. Boekomslagen in de winkel tonen nu een laadindicator.",
+        "no-NO": "Tilgjengeligheten for lokale stemmer vises tydeligere mens de lastes inn. Filnavn og filtyper for importerte bøker beholdes. Bokomslag i butikken viser nå en indikator mens de lastes inn.",
+        "pl-PL": "Dostępność głosów lokalnych jest teraz wyraźniejsza podczas wczytywania. Nazwy i rozszerzenia plików zaimportowanych książek są zachowywane. Okładki w sklepie wyświetlają teraz wskaźnik wczytywania.",
+        "pt-BR": "A disponibilidade das vozes locais fica mais clara durante o carregamento. Os nomes e as extensões dos arquivos dos livros importados são preservados. As capas da loja agora mostram um indicador durante o carregamento.",
+        "pt-PT": "A disponibilidade das vozes locais fica mais clara durante o carregamento. Os nomes e as extensões dos ficheiros dos livros importados são preservados. As capas da loja mostram agora um indicador durante o carregamento.",
+        "ro": "Disponibilitatea vocilor locale este afișată mai clar în timpul încărcării. Numele și extensiile fișierelor cărților importate sunt păstrate. Coperțile din magazin afișează acum un indicator în timpul încărcării.",
+        "ru-RU": "Доступность локальных голосов теперь понятнее во время загрузки. Имена и расширения файлов импортированных книг сохраняются. На обложках книг в магазине теперь отображается индикатор загрузки.",
+        "sv-SE": "Tillgängligheten för lokala röster visas tydligare medan de läses in. Filnamn och filändelser för importerade böcker bevaras. Bokomslag i butiken visar nu en laddningsindikator.",
+        "th": "ขณะโหลดเสียงในเครื่อง จะแสดงสถานะความพร้อมใช้งานให้ชัดเจนขึ้น ชื่อไฟล์และนามสกุลของหนังสือที่นำเข้าจะยังคงเดิม ปกหนังสือในร้านจะแสดงตัวบ่งชี้ระหว่างโหลด",
+        "tr-TR": "Yerel seslerin kullanılabilirliği yüklenirken artık daha net gösteriliyor. İçe aktarılan kitapların dosya adları ve uzantıları korunuyor. Mağazadaki kitap kapakları yüklenirken artık bir gösterge görüntüleniyor.",
+        "uk": "Доступність локальних голосів тепер зрозуміліше відображається під час завантаження. Назви й розширення файлів імпортованих книжок зберігаються. Обкладинки книжок у магазині тепер показують індикатор завантаження.",
+        "vi": "Tình trạng sẵn có của giọng đọc trên thiết bị được hiển thị rõ hơn khi đang tải. Tên và phần mở rộng tệp của sách đã nhập được giữ nguyên. Bìa sách trong cửa hàng hiện hiển thị chỉ báo khi đang tải.",
+        "zh-CN": "本地语音加载时，其可用状态显示得更加清晰。导入图书的文件名和扩展名会保留。书店中的图书封面在加载时现在会显示加载指示器。",
+        "zh-TW": "本機語音載入時，可用狀態會顯示得更清楚。匯入書籍的檔案名稱和副檔名會保留。書店中的書籍封面在載入時會顯示載入指示器。"
+      }
+    },
+    {
       "version": "4.5.7",
       "platforms": {
         "linux-github": true,

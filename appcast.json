@@ -2,6 +2,56 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "4.8.2",
+      "platforms": {
+        "linux-github": true,
+        "linux-snap-store": true,
+        "linux-flathub": false,
+        "linux-aur": true,
+        "macos-app-store": false,
+        "windows-microsoft-store": false
+      },
+      "urls-for-direct-downloading": {
+        "linux-github": "https://github.com/finnvyrn/maryanne-releases/releases/download/v4.8.2/Maryanne-x86_64.AppImage"
+      },
+      "releaseNotes": {
+        "ar": "تم الآن جمع إجراءات علامة التبويب «الأخيرة» خلف زر واحد.",
+        "bg": "Действията в раздела „Последни“ вече са събрани зад един бутон.",
+        "cs-CZ": "Akce na kartě Nedávné jsou nyní seskupené pod jedním tlačítkem.",
+        "de-DE": "Die Aktionen im Tab „Zuletzt verwendet“ sind jetzt hinter einer Schaltfläche gruppiert.",
+        "el-GR": "Οι ενέργειες στην καρτέλα «Πρόσφατα» συγκεντρώνονται πλέον πίσω από ένα κουμπί.",
+        "en-US": "Recent tab actions are now grouped behind one button.",
+        "es-419": "Las acciones de la pestaña Recientes ahora se agrupan detrás de un solo botón.",
+        "es-ES": "Las acciones de la pestaña Recientes ahora se agrupan detrás de un solo botón.",
+        "fi-FI": "Viimeisimmät-välilehden toiminnot on nyt koottu yhden painikkeen taakse.",
+        "fr-CA": "Les actions de l’onglet Récent sont maintenant regroupées derrière un seul bouton.",
+        "fr-FR": "Les actions de l’onglet Récent sont désormais regroupées derrière un seul bouton.",
+        "hi-IN": "हाल ही के टैब की कार्रवाइयाँ अब एक बटन के पीछे समूहित हैं।",
+        "hr": "Radnje na kartici Nedavno sada su objedinjene iza jednog gumba.",
+        "hu-HU": "A Legutóbbiak lap műveletei mostantól egyetlen gomb mögé kerültek.",
+        "id": "Tindakan di tab Terbaru kini dikelompokkan di balik satu tombol.",
+        "it-IT": "Le azioni della scheda Recenti sono ora raccolte dietro un unico pulsante.",
+        "iw-IL": "הפעולות בכרטיסייה 'אחרונים' מרוכזות כעת מאחורי כפתור אחד.",
+        "ja-JP": "最近使った項目タブの操作を、1つのボタンにまとめました。",
+        "ko-KR": "최근 탭의 작업을 이제 하나의 버튼으로 모았습니다.",
+        "ms": "Tindakan pada tab Terkini kini dikumpulkan di sebalik satu butang.",
+        "nl-NL": "Acties op het tabblad Recent staan nu achter één knop.",
+        "no-NO": "Handlingene i Nylig-fanen er nå samlet bak én knapp.",
+        "pl-PL": "Działania na karcie Ostatnie są teraz dostępne pod jednym przyciskiem.",
+        "pt-BR": "As ações da aba Recentes agora ficam agrupadas em um único botão.",
+        "pt-PT": "As ações do separador Recentes estão agora agrupadas num único botão.",
+        "ro": "Acțiunile din fila Recente sunt acum grupate în spatele unui singur buton.",
+        "ru-RU": "Действия на вкладке «Недавние» теперь сгруппированы за одной кнопкой.",
+        "sv-SE": "Åtgärderna på fliken Senaste är nu samlade bakom en knapp.",
+        "th": "รวมการทำงานในแท็บล่าสุดไว้หลังปุ่มเดียวแล้ว",
+        "tr-TR": "Son Kullanılanlar sekmesindeki işlemler artık tek bir düğmenin altında toplandı.",
+        "uk": "Дії на вкладці «Нещодавні» тепер згруповані за однією кнопкою.",
+        "vi": "Các thao tác trong tab Gần đây hiện được nhóm sau một nút duy nhất.",
+        "zh-CN": "最近使用标签页的操作现在收纳在一个按钮后。",
+        "zh-TW": "最近使用分頁的操作現在收納在單一按鈕之後。"
+      }
+    },
+    {
       "version": "4.8.1",
       "platforms": {
         "linux-github": true,
